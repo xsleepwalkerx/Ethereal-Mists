@@ -1,0 +1,1823 @@
+[
+  {
+    "class": "All (New Char)",
+    "command": "auto-given on first login",
+    "vnum": 30333,
+    "area_file": "vallandar.are",
+    "keywords": "shimmering black breastplate",
+    "short_desc": "a shimmering black breastplate",
+    "long_desc": "A shimmering black breastplate is lying here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "finger",
+      "shield",
+      "waist"
+    ],
+    "values": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "10",
+    "cost": "10000",
+    "applies": [
+      "moves +2",
+      "hitpoints +2",
+      "str +1",
+      "ac -25"
+    ]
+  },
+  {
+    "class": "All (New Char)",
+    "command": "auto-given on first login",
+    "vnum": 30334,
+    "area_file": "vallandar.are",
+    "keywords": "shimmering black helmet",
+    "short_desc": "a shimmering black helmet",
+    "long_desc": "A shimmering black helmet is lying here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "finger",
+      "shield",
+      "waist"
+    ],
+    "values": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "6",
+    "cost": "10000",
+    "applies": [
+      "moves +2",
+      "hitpoints +2",
+      "int +1",
+      "wis +1",
+      "ac -15"
+    ]
+  },
+  {
+    "class": "All (New Char)",
+    "command": "auto-given on first login",
+    "vnum": 30335,
+    "area_file": "vallandar.are",
+    "keywords": "shimmering black sleeves",
+    "short_desc": "a pair of shimmering black sleeves",
+    "long_desc": "A pair of shimmering black sleeves are lying here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "finger",
+      "shield",
+      "waist"
+    ],
+    "values": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "7",
+    "cost": "10000",
+    "applies": [
+      "moves +2",
+      "hitpoints +2",
+      "dex +1",
+      "ac -15"
+    ]
+  },
+  {
+    "class": "All (New Char)",
+    "command": "auto-given on first login",
+    "vnum": 30336,
+    "area_file": "vallandar.are",
+    "keywords": "black shimmering leggings",
+    "short_desc": "a pair of black shimmering leggings",
+    "long_desc": "A pair of black shimmering leggings are lying here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "finger",
+      "shield",
+      "waist"
+    ],
+    "values": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "7",
+    "cost": "10000",
+    "applies": [
+      "moves +2",
+      "hitpoints +2",
+      "con +1",
+      "ac -15"
+    ]
+  },
+  {
+    "class": "All (New Char)",
+    "command": "auto-given on first login",
+    "vnum": 30337,
+    "area_file": "vallandar.are",
+    "keywords": "black shimmering gauntlets",
+    "short_desc": "a pair of black shimmering gauntlets",
+    "long_desc": "A pair of black shimmering gauntlets are lying here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "finger",
+      "shield",
+      "waist"
+    ],
+    "values": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "5",
+    "cost": "10000",
+    "applies": [
+      "moves +2",
+      "hitpoints +2",
+      "str +1",
+      "ac -10"
+    ]
+  },
+  {
+    "class": "All (New Char)",
+    "command": "auto-given on first login",
+    "vnum": 30338,
+    "area_file": "vallandar.are",
+    "keywords": "black shimmering boots",
+    "short_desc": "a pair of black shimmering boots",
+    "long_desc": "A pair of black shimmering boots are lying here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "finger",
+      "shield",
+      "waist"
+    ],
+    "values": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "5",
+    "cost": "10000",
+    "applies": [
+      "moves +2",
+      "hitpoints +2",
+      "damroll +50",
+      "ac -10"
+    ]
+  },
+  {
+    "class": "All (New Char)",
+    "command": "auto-given on first login (x2)",
+    "vnum": 30339,
+    "area_file": "vallandar.are",
+    "keywords": "black shimmering bracer",
+    "short_desc": "a black shimmering bracer",
+    "long_desc": "A black shimmering bracer is lying here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "finger",
+      "shield",
+      "waist"
+    ],
+    "values": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "3",
+    "cost": "10000",
+    "applies": [
+      "moves +2",
+      "hitpoints +2",
+      "ac -10"
+    ]
+  },
+  {
+    "class": "All (New Char)",
+    "command": "auto-given on first login (x2)",
+    "vnum": 30340,
+    "area_file": "vallandar.are",
+    "keywords": "black shimmering long sword longsword",
+    "short_desc": "a black shimmering longsword",
+    "long_desc": "A black shimmering longsword is lying here.",
+    "item_type": "weapon",
+    "wear_locations": [
+      "finger",
+      "shield",
+      "waist",
+      "hold"
+    ],
+    "values": [
+      "57034",
+      "20",
+      "30",
+      "3"
+    ],
+    "weight": "6",
+    "cost": "10000",
+    "applies": [
+      "moves +8",
+      "hitpoints +8",
+      "hitroll +25",
+      "mana +25"
+    ]
+  },
+  {
+    "class": "All (New Char)",
+    "command": "auto-given on first login (x2)",
+    "vnum": 30342,
+    "area_file": "vallandar.are",
+    "keywords": "black shimmering ring",
+    "short_desc": "a black shimmering ring",
+    "long_desc": "A black shimmering ring is lying here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "finger",
+      "shield",
+      "waist"
+    ],
+    "values": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "1",
+    "cost": "10000",
+    "applies": [
+      "moves +2",
+      "hitpoints +2"
+    ]
+  },
+  {
+    "class": "All (New Char)",
+    "command": "auto-given on first login (x2)",
+    "vnum": 30343,
+    "area_file": "vallandar.are",
+    "keywords": "black shimmering collar",
+    "short_desc": "a black shimmering collar",
+    "long_desc": "A black shimmering collar is lying here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "finger",
+      "shield",
+      "waist"
+    ],
+    "values": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "2",
+    "cost": "10000",
+    "applies": [
+      "moves +2",
+      "hitpoints +2"
+    ]
+  },
+  {
+    "class": "Vampire",
+    "command": "vampirearmor claw — 100 primal + 400 qp",
+    "vnum": 29606,
+    "area_file": "relic.are",
+    "keywords": "Claw of the Damned",
+    "short_desc": "Claw of the Damned",
+    "long_desc": "The Claw of the Damned",
+    "item_type": "weapon",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "4",
+      "20",
+      "30",
+      "5"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": [
+      "ac -50",
+      "damroll +500",
+      "moves +30",
+      "hitpoints +30"
+    ]
+  },
+  {
+    "class": "Vampire",
+    "command": "vampirearmor plate — 100 primal + 400 qp",
+    "vnum": 29607,
+    "area_file": "relic.are",
+    "keywords": "pitch black plate",
+    "short_desc": "a Pitch Black Plate",
+    "long_desc": "A Pitch Black Plate",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "30",
+      "1",
+      "6",
+      "57"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": [
+      "damroll +1000",
+      "moves +35",
+      "hitpoints +35",
+      "ac -100"
+    ]
+  },
+  {
+    "class": "Vampire",
+    "command": "vampirearmor helm — 100 primal + 400 qp",
+    "vnum": 29608,
+    "area_file": "relic.are",
+    "keywords": "pitch black helm",
+    "short_desc": "a Pitch Black Helm",
+    "long_desc": "A Pitch Black Helm",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "30",
+      "1",
+      "6",
+      "52"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": [
+      "damroll +1000",
+      "moves +35",
+      "hitpoints +35",
+      "ac -100"
+    ]
+  },
+  {
+    "class": "Vampire",
+    "command": "vampirearmor bracer — 100 primal + 400 qp",
+    "vnum": 29609,
+    "area_file": "relic.are",
+    "keywords": "Pitch Black Bracers",
+    "short_desc": "Pitch Black Bracers",
+    "long_desc": "A Pitch Black Bracer lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "17"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": [
+      "ac -100",
+      "damroll +500",
+      "moves +35",
+      "hitpoints +35"
+    ]
+  },
+  {
+    "class": "Vampire",
+    "command": "staff-granted (gen ≤ 2)",
+    "vnum": 29610,
+    "area_file": "relic.are",
+    "keywords": "Claw of Caine",
+    "short_desc": "Claw of Caine",
+    "long_desc": "The Claw of Caine",
+    "item_type": "weapon",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "18004",
+      "50",
+      "50",
+      "5"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": [
+      "ac -50",
+      "damroll +500",
+      "moves +45",
+      "hitpoints +45"
+    ]
+  },
+  {
+    "class": "Vampire",
+    "command": "ritualitem statue — 15 qp",
+    "vnum": 29628,
+    "area_file": "relic.are",
+    "keywords": "statue",
+    "short_desc": "a small statue of Xentoth",
+    "long_desc": "A small statue sits here",
+    "item_type": "treasure",
+    "wear_locations": [
+      "(none)"
+    ],
+    "values": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "100",
+    "cost": "0",
+    "applies": [
+      "spells -100",
+      "hitpoints +50"
+    ]
+  },
+  {
+    "class": "Mage",
+    "command": "magearmor robes — 100 primal + 400 qp",
+    "vnum": 29611,
+    "area_file": "relic.are",
+    "keywords": "robes mage",
+    "short_desc": "Robes of Wisdom",
+    "long_desc": "A small pile of cloth lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "feet",
+      "arms",
+      "hold"
+    ],
+    "values": [
+      "30",
+      "0",
+      "0",
+      "54"
+    ],
+    "weight": "-5",
+    "cost": "0",
+    "applies": [
+      "spells -100",
+      "ac -50",
+      "mana +1000"
+    ]
+  },
+  {
+    "class": "Mage",
+    "command": "magearmor ring — 100 primal + 400 qp",
+    "vnum": 29612,
+    "area_file": "relic.are",
+    "keywords": "ring mage",
+    "short_desc": "Ring of Meditation",
+    "long_desc": "A small ring lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "feet",
+      "hold"
+    ],
+    "values": [
+      "30",
+      "0",
+      "0",
+      "57"
+    ],
+    "weight": "-5",
+    "cost": "0",
+    "applies": [
+      "spells -100",
+      "ac -50",
+      "mana +1000"
+    ]
+  },
+  {
+    "class": "Mage",
+    "command": "magearmor talisman — 100 primal + 400 qp",
+    "vnum": 29613,
+    "area_file": "relic.are",
+    "keywords": "talisman mage",
+    "short_desc": "an engraved talisman",
+    "long_desc": "A silver talisman lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "feet",
+      "hold"
+    ],
+    "values": [
+      "30",
+      "0",
+      "0",
+      "16"
+    ],
+    "weight": "-5",
+    "cost": "0",
+    "applies": [
+      "spells -100",
+      "moves +50",
+      "hitpoints +50",
+      "mana +1000"
+    ]
+  },
+  {
+    "class": "Mage",
+    "command": "magearmor breastplate — 100 primal + 400 qp",
+    "vnum": 29614,
+    "area_file": "relic.are",
+    "keywords": "breastplate mage",
+    "short_desc": "breastplate of inner fortitude",
+    "long_desc": "A gold breastplate lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "feet",
+      "hold"
+    ],
+    "values": [
+      "30",
+      "0",
+      "0",
+      "16"
+    ],
+    "weight": "-5",
+    "cost": "0",
+    "applies": [
+      "spells -100",
+      "ac -50",
+      "mana +1000"
+    ]
+  },
+  {
+    "class": "Mage",
+    "command": "magearmor staff — 100 primal + 400 qp",
+    "vnum": 29615,
+    "area_file": "relic.are",
+    "keywords": "staff mage",
+    "short_desc": "the legendary staff of Raistlin",
+    "long_desc": "A long wooden staff stands here of its own power.",
+    "item_type": "armour",
+    "wear_locations": [
+      "feet",
+      "hold"
+    ],
+    "values": [
+      "50",
+      "0",
+      "0",
+      "8"
+    ],
+    "weight": "-5",
+    "cost": "0",
+    "applies": [
+      "spells -100",
+      "ac -50",
+      "mana +1000"
+    ]
+  },
+  {
+    "class": "Mage",
+    "command": "staff-granted (level ≥ 6)",
+    "vnum": 29616,
+    "area_file": "relic.are",
+    "keywords": "tome wisdom archmage",
+    "short_desc": "the Tome of Wisdom",
+    "long_desc": "A large dusty book lies on the floor here.",
+    "item_type": "spellbook",
+    "wear_locations": [
+      "feet",
+      "hold"
+    ],
+    "values": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": [
+      "spells -500",
+      "ac -100",
+      "mana +2000"
+    ]
+  },
+  {
+    "class": "Ninja",
+    "command": "ninjaarmor kabuto — 100 primal + 400 qp",
+    "vnum": 29617,
+    "area_file": "relic.are",
+    "keywords": "ninja kabuto helmet",
+    "short_desc": "a Kabuto",
+    "long_desc": "A Kabuto lies here on the ground.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "30",
+      "1",
+      "6",
+      "5"
+    ],
+    "weight": "1",
+    "cost": "0",
+    "applies": [
+      "moves +35",
+      "hitpoints +35",
+      "ac -50"
+    ]
+  },
+  {
+    "class": "Ninja",
+    "command": "ninjaarmor muneate — 100 primal + 400 qp",
+    "vnum": 29618,
+    "area_file": "relic.are",
+    "keywords": "ninja muneate plate",
+    "short_desc": "a Muneate",
+    "long_desc": "A Muneate",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "30",
+      "1",
+      "6",
+      "17"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": [
+      "damroll +500",
+      "moves +35",
+      "hitpoints +35",
+      "ac -100"
+    ]
+  },
+  {
+    "class": "Ninja",
+    "command": "ninjaarmor eri — 100 primal + 400 qp",
+    "vnum": 29619,
+    "area_file": "relic.are",
+    "keywords": "ninja eri collar",
+    "short_desc": "eri",
+    "long_desc": "A Eri lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "57"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": [
+      "ac -50",
+      "damroll +500",
+      "moves +35",
+      "hitpoints +35"
+    ]
+  },
+  {
+    "class": "Ninja",
+    "command": "ninjaarmor tanto — 100 primal + 400 qp",
+    "vnum": 29620,
+    "area_file": "relic.are",
+    "keywords": "ninja tanto dagger",
+    "short_desc": "Tanto",
+    "long_desc": "Tanto",
+    "item_type": "weapon",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "53",
+      "20",
+      "30",
+      "11"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": [
+      "ac -50",
+      "damroll +500",
+      "moves +30",
+      "hitpoints +30"
+    ]
+  },
+  {
+    "class": "Ninja",
+    "command": "staff-granted (gen ≤ 2)",
+    "vnum": 29621,
+    "area_file": "relic.are",
+    "keywords": "ninja kyoujin dagger",
+    "short_desc": "Kyoujin",
+    "long_desc": "Kyoujin",
+    "item_type": "weapon",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "8004",
+      "50",
+      "50",
+      "11"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": [
+      "ac -50",
+      "damroll +500",
+      "moves +45",
+      "hitpoints +45"
+    ]
+  },
+  {
+    "class": "Werewolf",
+    "command": "wolfarmor ring — 100 primal + 400 qp",
+    "vnum": 29622,
+    "area_file": "relic.are",
+    "keywords": "wolf moon ring",
+    "short_desc": "Moon Ring",
+    "long_desc": "A small, blue ring",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "57"
+    ],
+    "weight": "1",
+    "cost": "0",
+    "applies": [
+      "ac -50",
+      "moves +25",
+      "hitpoints +25",
+      "hitroll +500"
+    ]
+  },
+  {
+    "class": "Werewolf",
+    "command": "wolfarmor paws — 100 primal + 400 qp",
+    "vnum": 29623,
+    "area_file": "relic.are",
+    "keywords": "wolf paws gaia",
+    "short_desc": "Paws of Gaia",
+    "long_desc": "An odd pair of boots",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "46"
+    ],
+    "weight": "1",
+    "cost": "0",
+    "applies": [
+      "ac -50",
+      "moves +30",
+      "hitpoints +30",
+      "hitroll +500"
+    ]
+  },
+  {
+    "class": "Werewolf",
+    "command": "wolfarmor fur — 100 primal + 400 qp",
+    "vnum": 29624,
+    "area_file": "relic.are",
+    "keywords": "wolf fur plate",
+    "short_desc": "Fur of the Wolf",
+    "long_desc": "An odd bodypiece",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "16"
+    ],
+    "weight": "1",
+    "cost": "0",
+    "applies": [
+      "hitroll +1000",
+      "ac -50",
+      "moves +25",
+      "hitpoints +25"
+    ]
+  },
+  {
+    "class": "Werewolf",
+    "command": "wolfarmor belt — 100 primal + 400 qp",
+    "vnum": 29625,
+    "area_file": "relic.are",
+    "keywords": "wolf belt fallen wyrm",
+    "short_desc": "Belt of the Fallen Wyrm",
+    "long_desc": "A red belt",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "2"
+    ],
+    "weight": "1",
+    "cost": "0",
+    "applies": [
+      "ac -50",
+      "moves +25",
+      "hitpoints +25",
+      "str +5"
+    ]
+  },
+  {
+    "class": "Werewolf",
+    "command": "wolfarmor klaive — 100 primal + 400 qp",
+    "vnum": 29626,
+    "area_file": "relic.are",
+    "keywords": "wolf lesser klaive",
+    "short_desc": "Lesser Klaive",
+    "long_desc": "A silvery weapon",
+    "item_type": "weapon",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "4",
+      "20",
+      "30",
+      "1"
+    ],
+    "weight": "1",
+    "cost": "0",
+    "applies": [
+      "hitroll +500",
+      "moves +30",
+      "hitpoints +30",
+      "str +5"
+    ]
+  },
+  {
+    "class": "Werewolf",
+    "command": "staff-granted (gen ≤ 2)",
+    "vnum": 29627,
+    "area_file": "relic.are",
+    "keywords": "wolf greater klaive",
+    "short_desc": "Greater Klaive",
+    "long_desc": "A large silvery weapon",
+    "item_type": "weapon",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "18000",
+      "35",
+      "45",
+      "1"
+    ],
+    "weight": "1",
+    "cost": "0",
+    "applies": [
+      "hitroll +200",
+      "ac -50",
+      "moves +40",
+      "hitpoints +40"
+    ]
+  },
+  {
+    "class": "Demon",
+    "command": "demonarmour <colour> ring — 5000 power + 100-1500 qp",
+    "vnum": 29650,
+    "notes": "template: %s=colour",
+    "area_file": "relic.are",
+    "keywords": "%s %sic ring",
+    "short_desc": "a %s %sic ring",
+    "long_desc": "A ring crafted from %s %ssteel lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": []
+  },
+  {
+    "class": "Demon",
+    "command": "demonarmour <colour> collar — 5000 power + 100-1500 qp",
+    "vnum": 29651,
+    "notes": "template",
+    "area_file": "relic.are",
+    "keywords": "%s %sic collar",
+    "short_desc": "a %s %sic collar",
+    "long_desc": "A collar crafted from %s %ssteel lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": []
+  },
+  {
+    "class": "Demon",
+    "command": "demonarmour <colour> plate — 5000 power + 100-1500 qp",
+    "vnum": 29652,
+    "notes": "template",
+    "area_file": "relic.are",
+    "keywords": "%s %sic armor armour breastplate plate",
+    "short_desc": "a %s %sic breastplate",
+    "long_desc": "A collar crafted from %s %ssteel lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": []
+  },
+  {
+    "class": "Demon",
+    "command": "demonarmour <colour> helmet — 5000 power + 100-1500 qp",
+    "vnum": 29653,
+    "notes": "template",
+    "area_file": "relic.are",
+    "keywords": "%s %sic helmet",
+    "short_desc": "a %s %sic helmet",
+    "long_desc": "A helmet crafted from %s %ssteel lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": []
+  },
+  {
+    "class": "Demon",
+    "command": "demonarmour <colour> leggings — 5000 power + 100-1500 qp",
+    "vnum": 29654,
+    "notes": "template",
+    "area_file": "relic.are",
+    "keywords": "%s %sic leggings",
+    "short_desc": "a pair of %s %sic leggings",
+    "long_desc": "A pair of leggings crafted from %s %ssteel lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": []
+  },
+  {
+    "class": "Demon",
+    "command": "demonarmour <colour> boots — 5000 power + 100-1500 qp",
+    "vnum": 29655,
+    "notes": "template",
+    "area_file": "relic.are",
+    "keywords": "%s %sic boots",
+    "short_desc": "a pair of %s %sic boots",
+    "long_desc": "A pair of boots crafted from %s %ssteel lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": []
+  },
+  {
+    "class": "Demon",
+    "command": "demonarmour <colour> gauntlets — 5000 power + 100-1500 qp",
+    "vnum": 29656,
+    "notes": "template",
+    "area_file": "relic.are",
+    "keywords": "%s %sic gauntlets gloves",
+    "short_desc": "a pair of %s %sic gauntlets",
+    "long_desc": "A pair of gauntlets crafted from %s %ssteel lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": []
+  },
+  {
+    "class": "Demon",
+    "command": "demonarmour <colour> sleeves — 5000 power + 100-1500 qp",
+    "vnum": 29657,
+    "notes": "template",
+    "area_file": "relic.are",
+    "keywords": "%s %sic sleeves",
+    "short_desc": "a pair of %s %sic sleeves",
+    "long_desc": "A pair of sleeves crafted from %s %ssteel lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": []
+  },
+  {
+    "class": "Demon",
+    "command": "demonarmour <colour> cape — 5000 power + 100-1500 qp",
+    "vnum": 29658,
+    "notes": "template",
+    "area_file": "relic.are",
+    "keywords": "%s %sic cape",
+    "short_desc": "a %s %sic cape",
+    "long_desc": "A cape crafted from %s %ssilk lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": []
+  },
+  {
+    "class": "Demon",
+    "command": "demonarmour <colour> belt — 5000 power + 100-1500 qp",
+    "vnum": 29659,
+    "notes": "template",
+    "area_file": "relic.are",
+    "keywords": "%s %sic belt",
+    "short_desc": "a %s %sic belt",
+    "long_desc": "A belt crafted from %s %ssteel lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": []
+  },
+  {
+    "class": "Demon",
+    "command": "demonarmour <colour> bracer — 5000 power + 100-1500 qp",
+    "vnum": 29660,
+    "notes": "template",
+    "area_file": "relic.are",
+    "keywords": "%s %sic bracer",
+    "short_desc": "a %s %sic bracer",
+    "long_desc": "A bracer crafted from %s %ssteel lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": []
+  },
+  {
+    "class": "Demon",
+    "command": "demonarmour <colour> visor — 5000 power + 100-1500 qp",
+    "vnum": 29661,
+    "notes": "template",
+    "area_file": "relic.are",
+    "keywords": "%s %sic visor",
+    "short_desc": "a %s %sic visor",
+    "long_desc": "A visor crafted from %s %ssteel lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": []
+  },
+  {
+    "class": "Demon",
+    "command": "soulblade longsword — granted by elder demon (disc[10])",
+    "vnum": 29662,
+    "area_file": "relic.are",
+    "keywords": "black demonic longsword sword",
+    "short_desc": "a black demonic longsword",
+    "long_desc": "A longsword crafted from black demonsteel lies here.",
+    "item_type": "weapon",
+    "wear_locations": [
+      "shield",
+      "hold"
+    ],
+    "values": [
+      "18000",
+      "25",
+      "50",
+      "3"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": [
+      "moves +50",
+      "hitpoints +50"
+    ]
+  },
+  {
+    "class": "Demon",
+    "command": "soulblade shortsword — granted by elder demon (disc[10])",
+    "vnum": 29663,
+    "area_file": "relic.are",
+    "keywords": "black demonic shortsword sword",
+    "short_desc": "a black demonic shortsword",
+    "long_desc": "A shortsword crafted from black demonsteel lies here.",
+    "item_type": "weapon",
+    "wear_locations": [
+      "shield",
+      "hold"
+    ],
+    "values": [
+      "17000",
+      "25",
+      "50",
+      "11"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": [
+      "moves +50",
+      "hitpoints +50"
+    ]
+  },
+  {
+    "class": "Angel",
+    "command": "angelarmour <colour> ring — 5000 power + 100-1500 qp",
+    "vnum": 29650,
+    "notes": "shared template with Demon",
+    "area_file": "relic.are",
+    "keywords": "%s %sic ring",
+    "short_desc": "a %s %sic ring",
+    "long_desc": "A ring crafted from %s %ssteel lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": []
+  },
+  {
+    "class": "Angel",
+    "command": "angelarmour <colour> collar — 5000 power + 100-1500 qp",
+    "vnum": 29651,
+    "notes": "shared template",
+    "area_file": "relic.are",
+    "keywords": "%s %sic collar",
+    "short_desc": "a %s %sic collar",
+    "long_desc": "A collar crafted from %s %ssteel lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": []
+  },
+  {
+    "class": "Angel",
+    "command": "angelarmour <colour> plate — 5000 power + 100-1500 qp",
+    "vnum": 29652,
+    "notes": "shared template",
+    "area_file": "relic.are",
+    "keywords": "%s %sic armor armour breastplate plate",
+    "short_desc": "a %s %sic breastplate",
+    "long_desc": "A collar crafted from %s %ssteel lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": []
+  },
+  {
+    "class": "Angel",
+    "command": "angelarmour <colour> helmet — 5000 power + 100-1500 qp",
+    "vnum": 29653,
+    "notes": "shared template",
+    "area_file": "relic.are",
+    "keywords": "%s %sic helmet",
+    "short_desc": "a %s %sic helmet",
+    "long_desc": "A helmet crafted from %s %ssteel lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": []
+  },
+  {
+    "class": "Angel",
+    "command": "angelarmour <colour> leggings — 5000 power + 100-1500 qp",
+    "vnum": 29654,
+    "notes": "shared template",
+    "area_file": "relic.are",
+    "keywords": "%s %sic leggings",
+    "short_desc": "a pair of %s %sic leggings",
+    "long_desc": "A pair of leggings crafted from %s %ssteel lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": []
+  },
+  {
+    "class": "Angel",
+    "command": "angelarmour <colour> boots — 5000 power + 100-1500 qp",
+    "vnum": 29655,
+    "notes": "shared template",
+    "area_file": "relic.are",
+    "keywords": "%s %sic boots",
+    "short_desc": "a pair of %s %sic boots",
+    "long_desc": "A pair of boots crafted from %s %ssteel lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": []
+  },
+  {
+    "class": "Angel",
+    "command": "angelarmour <colour> gauntlets — 5000 power + 100-1500 qp",
+    "vnum": 29656,
+    "notes": "shared template",
+    "area_file": "relic.are",
+    "keywords": "%s %sic gauntlets gloves",
+    "short_desc": "a pair of %s %sic gauntlets",
+    "long_desc": "A pair of gauntlets crafted from %s %ssteel lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": []
+  },
+  {
+    "class": "Angel",
+    "command": "angelarmour <colour> sleeves — 5000 power + 100-1500 qp",
+    "vnum": 29657,
+    "notes": "shared template",
+    "area_file": "relic.are",
+    "keywords": "%s %sic sleeves",
+    "short_desc": "a pair of %s %sic sleeves",
+    "long_desc": "A pair of sleeves crafted from %s %ssteel lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": []
+  },
+  {
+    "class": "Angel",
+    "command": "angelarmour <colour> cape — 5000 power + 100-1500 qp",
+    "vnum": 29658,
+    "notes": "shared template",
+    "area_file": "relic.are",
+    "keywords": "%s %sic cape",
+    "short_desc": "a %s %sic cape",
+    "long_desc": "A cape crafted from %s %ssilk lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": []
+  },
+  {
+    "class": "Angel",
+    "command": "angelarmour <colour> belt — 5000 power + 100-1500 qp",
+    "vnum": 29659,
+    "notes": "shared template",
+    "area_file": "relic.are",
+    "keywords": "%s %sic belt",
+    "short_desc": "a %s %sic belt",
+    "long_desc": "A belt crafted from %s %ssteel lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": []
+  },
+  {
+    "class": "Angel",
+    "command": "angelarmour <colour> bracer — 5000 power + 100-1500 qp",
+    "vnum": 29660,
+    "notes": "shared template",
+    "area_file": "relic.are",
+    "keywords": "%s %sic bracer",
+    "short_desc": "a %s %sic bracer",
+    "long_desc": "A bracer crafted from %s %ssteel lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": []
+  },
+  {
+    "class": "Angel",
+    "command": "angelarmour <colour> visor — 5000 power + 100-1500 qp",
+    "vnum": 29661,
+    "notes": "shared template",
+    "area_file": "relic.are",
+    "keywords": "%s %sic visor",
+    "short_desc": "a %s %sic visor",
+    "long_desc": "A visor crafted from %s %ssteel lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "0"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": []
+  },
+  {
+    "class": "Angel",
+    "command": "soulblade longsword — granted by elder angel (disc[10])",
+    "vnum": 29664,
+    "area_file": "relic.are",
+    "keywords": "white angelic longsword sword",
+    "short_desc": "a white angelic longsword",
+    "long_desc": "A longsword crafted from white angelsteel lies here.",
+    "item_type": "weapon",
+    "wear_locations": [
+      "about",
+      "hold"
+    ],
+    "values": [
+      "18000",
+      "25",
+      "50",
+      "3"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": [
+      "moves +50",
+      "hitpoints +50"
+    ]
+  },
+  {
+    "class": "Angel",
+    "command": "soulblade shortsword — granted by elder angel (disc[10])",
+    "vnum": 29665,
+    "area_file": "relic.are",
+    "keywords": "white angelic shortsword sword",
+    "short_desc": "a white angelic shortsword",
+    "long_desc": "A shortsword crafted from white angelsteel lies here.",
+    "item_type": "weapon",
+    "wear_locations": [
+      "about",
+      "hold"
+    ],
+    "values": [
+      "17000",
+      "25",
+      "50",
+      "11"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": [
+      "moves +50",
+      "hitpoints +50"
+    ]
+  },
+  {
+    "class": "Kindred of East",
+    "command": "chiweapon ChiDagger — 25 chi, Tapestry discipline >2",
+    "vnum": 29687,
+    "notes": "MISSING: no area definition",
+    "area_file": "MISSING"
+  },
+  {
+    "class": "Kindred of East",
+    "command": "chiweapon YangStaff — 25 chi, Yang discipline >1",
+    "vnum": 29688,
+    "notes": "MISSING: no area definition",
+    "area_file": "MISSING"
+  },
+  {
+    "class": "Kindred of East",
+    "command": "chiweapon YinFang — 25 chi, Yin discipline >1",
+    "vnum": 29689,
+    "notes": "MISSING: no area definition",
+    "area_file": "MISSING"
+  },
+  {
+    "class": "Kindred of East",
+    "command": "koequip robe — 70 primal",
+    "vnum": 29714,
+    "area_file": "relic.are",
+    "keywords": "robe koe",
+    "short_desc": "A long robe",
+    "long_desc": "A long black robe lies here.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "30",
+      "1",
+      "6",
+      "57"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": [
+      "ac -100",
+      "hitpoints +35",
+      "moves +35",
+      "damroll +1000"
+    ]
+  },
+  {
+    "class": "Kindred of East",
+    "command": "koequip sandles — 70 primal",
+    "vnum": 29715,
+    "area_file": "relic.are",
+    "keywords": "sandles koe",
+    "short_desc": "A pair of sandles",
+    "long_desc": "A set of sandles sit on the floor.",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "46"
+    ],
+    "weight": "1",
+    "cost": "0",
+    "applies": [
+      "hitroll +500",
+      "hitpoints +30",
+      "moves +30",
+      "ac -50"
+    ]
+  },
+  {
+    "class": "Kindred of East",
+    "command": "koequip pendent — 70 primal",
+    "vnum": 29716,
+    "area_file": "relic.are",
+    "keywords": "Pendant koe",
+    "short_desc": "A pendant",
+    "long_desc": "A pendant lies curled up on the floor",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "57"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": [
+      "hitpoints +35",
+      "moves +35",
+      "hitroll +500",
+      "ac -50"
+    ]
+  },
+  {
+    "class": "Kindred of East",
+    "command": "koequip bracelet — 70 primal",
+    "vnum": 29717,
+    "area_file": "relic.are",
+    "keywords": "bracelet koe",
+    "short_desc": "A bracelet",
+    "long_desc": "A shiny bracelet glimmers on the ground",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "17"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": [
+      "hitpoints +35",
+      "moves +35",
+      "hitroll +500",
+      "ac -100"
+    ]
+  },
+  {
+    "class": "Fae",
+    "command": "faeequipment crown — 100 primal + 400 qp",
+    "vnum": 29718,
+    "area_file": "relic.are",
+    "keywords": "crown fae",
+    "short_desc": "A red crown",
+    "long_desc": "We'll set descs later",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "11"
+    ],
+    "weight": "1",
+    "cost": "1000",
+    "applies": [
+      "ac -100",
+      "hitpoints +50",
+      "moves +50"
+    ]
+  },
+  {
+    "class": "Fae",
+    "command": "faeequipment cloak — 100 primal + 400 qp",
+    "vnum": 29719,
+    "area_file": "relic.are",
+    "keywords": "cloak fae",
+    "short_desc": "A forest green cloak",
+    "long_desc": "We'll set descs later",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "17"
+    ],
+    "weight": "1",
+    "cost": "1000",
+    "applies": [
+      "hitpoints +50",
+      "moves +50",
+      "ac -100"
+    ]
+  },
+  {
+    "class": "Fae",
+    "command": "faeequipment talisman — 100 primal + 400 qp",
+    "vnum": 29720,
+    "area_file": "relic.are",
+    "keywords": "talisman fae",
+    "short_desc": "A talisman of the Woods",
+    "long_desc": "We'll set these later",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "10"
+    ],
+    "weight": "1",
+    "cost": "1000",
+    "applies": [
+      "ac -100",
+      "hitpoints +50",
+      "moves +50"
+    ]
+  },
+  {
+    "class": "Fae",
+    "command": "faeequipment pendant — 100 primal + 400 qp",
+    "vnum": 29721,
+    "area_file": "relic.are",
+    "keywords": "pendant fae",
+    "short_desc": "A pendant of the Mother",
+    "long_desc": "We'll set these later",
+    "item_type": "armour",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "25",
+      "0",
+      "0",
+      "12"
+    ],
+    "weight": "1",
+    "cost": "1000",
+    "applies": [
+      "ac -100",
+      "moves +50",
+      "hitpoints +50"
+    ]
+  },
+  {
+    "class": "Fae",
+    "command": "faeequipment rapier — 100 primal + 400 qp",
+    "vnum": 29722,
+    "area_file": "relic.are",
+    "keywords": "rapier fae",
+    "short_desc": "A long woodland rapier",
+    "long_desc": "We'll set these later",
+    "item_type": "weapon",
+    "wear_locations": [
+      "hold"
+    ],
+    "values": [
+      "68",
+      "20",
+      "30",
+      "11"
+    ],
+    "weight": "1",
+    "cost": "1000000",
+    "applies": [
+      "hitpoints +50",
+      "moves +50"
+    ]
+  }
+]

@@ -1,0 +1,677 @@
+==============================================================================
+  ETHEREAL MISTS — CLASS EQUIPMENT REFERENCE
+  Generated from source code + area files
+==============================================================================
+
+──────────────────────────────────────────────────────────────────────────────
+  CLASS: All (New Char)
+──────────────────────────────────────────────────────────────────────────────
+
+  VNUM 30333  a shimmering black breastplate
+    Command      : auto-given on first login
+    Type         : armour
+    Wear         : finger, shield, waist
+    Keywords     : shimmering black breastplate
+    Long desc    : A shimmering black breastplate is lying here.
+    Applies      : moves +2, hitpoints +2, str +1, ac -25
+
+  VNUM 30334  a shimmering black helmet
+    Command      : auto-given on first login
+    Type         : armour
+    Wear         : finger, shield, waist
+    Keywords     : shimmering black helmet
+    Long desc    : A shimmering black helmet is lying here.
+    Applies      : moves +2, hitpoints +2, int +1, wis +1, ac -15
+
+  VNUM 30335  a pair of shimmering black sleeves
+    Command      : auto-given on first login
+    Type         : armour
+    Wear         : finger, shield, waist
+    Keywords     : shimmering black sleeves
+    Long desc    : A pair of shimmering black sleeves are lying here.
+    Applies      : moves +2, hitpoints +2, dex +1, ac -15
+
+  VNUM 30336  a pair of black shimmering leggings
+    Command      : auto-given on first login
+    Type         : armour
+    Wear         : finger, shield, waist
+    Keywords     : black shimmering leggings
+    Long desc    : A pair of black shimmering leggings are lying here.
+    Applies      : moves +2, hitpoints +2, con +1, ac -15
+
+  VNUM 30337  a pair of black shimmering gauntlets
+    Command      : auto-given on first login
+    Type         : armour
+    Wear         : finger, shield, waist
+    Keywords     : black shimmering gauntlets
+    Long desc    : A pair of black shimmering gauntlets are lying here.
+    Applies      : moves +2, hitpoints +2, str +1, ac -10
+
+  VNUM 30338  a pair of black shimmering boots
+    Command      : auto-given on first login
+    Type         : armour
+    Wear         : finger, shield, waist
+    Keywords     : black shimmering boots
+    Long desc    : A pair of black shimmering boots are lying here.
+    Applies      : moves +2, hitpoints +2, damroll +50, ac -10
+
+  VNUM 30339  a black shimmering bracer
+    Command      : auto-given on first login (x2)
+    Type         : armour
+    Wear         : finger, shield, waist
+    Keywords     : black shimmering bracer
+    Long desc    : A black shimmering bracer is lying here.
+    Applies      : moves +2, hitpoints +2, ac -10
+
+  VNUM 30340  a black shimmering longsword
+    Command      : auto-given on first login (x2)
+    Type         : weapon
+    Wear         : finger, shield, waist, hold
+    Keywords     : black shimmering long sword longsword
+    Long desc    : A black shimmering longsword is lying here.
+    Values       : 57034 20 30 3
+    Applies      : moves +8, hitpoints +8, hitroll +25, mana +25
+
+  VNUM 30342  a black shimmering ring
+    Command      : auto-given on first login (x2)
+    Type         : armour
+    Wear         : finger, shield, waist
+    Keywords     : black shimmering ring
+    Long desc    : A black shimmering ring is lying here.
+    Applies      : moves +2, hitpoints +2
+
+  VNUM 30343  a black shimmering collar
+    Command      : auto-given on first login (x2)
+    Type         : armour
+    Wear         : finger, shield, waist
+    Keywords     : black shimmering collar
+    Long desc    : A black shimmering collar is lying here.
+    Applies      : moves +2, hitpoints +2
+
+──────────────────────────────────────────────────────────────────────────────
+  CLASS: Vampire
+──────────────────────────────────────────────────────────────────────────────
+
+  VNUM 29606  Claw of the Damned
+    Command      : vampirearmor claw — 100 primal + 400 qp
+    Type         : weapon
+    Wear         : hold
+    Keywords     : Claw of the Damned
+    Long desc    : The Claw of the Damned
+    Values       : 4 20 30 5
+    Applies      : ac -50, damroll +500, moves +30, hitpoints +30
+
+  VNUM 29607  a Pitch Black Plate
+    Command      : vampirearmor plate — 100 primal + 400 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : pitch black plate
+    Long desc    : A Pitch Black Plate
+    Values       : 30 1 6 57
+    Applies      : damroll +1000, moves +35, hitpoints +35, ac -100
+
+  VNUM 29608  a Pitch Black Helm
+    Command      : vampirearmor helm — 100 primal + 400 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : pitch black helm
+    Long desc    : A Pitch Black Helm
+    Values       : 30 1 6 52
+    Applies      : damroll +1000, moves +35, hitpoints +35, ac -100
+
+  VNUM 29609  Pitch Black Bracers
+    Command      : vampirearmor bracer — 100 primal + 400 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : Pitch Black Bracers
+    Long desc    : A Pitch Black Bracer lies here.
+    Values       : 25 0 0 17
+    Applies      : ac -100, damroll +500, moves +35, hitpoints +35
+
+  VNUM 29610  Claw of Caine
+    Command      : staff-granted (gen ≤ 2)
+    Type         : weapon
+    Wear         : hold
+    Keywords     : Claw of Caine
+    Long desc    : The Claw of Caine
+    Values       : 18004 50 50 5
+    Applies      : ac -50, damroll +500, moves +45, hitpoints +45
+
+  VNUM 29628  a small statue of Xentoth
+    Command      : ritualitem statue — 15 qp
+    Type         : treasure
+    Wear         : (none)
+    Keywords     : statue
+    Long desc    : A small statue sits here
+    Applies      : spells -100, hitpoints +50
+
+──────────────────────────────────────────────────────────────────────────────
+  CLASS: Mage
+──────────────────────────────────────────────────────────────────────────────
+
+  VNUM 29611  Robes of Wisdom
+    Command      : magearmor robes — 100 primal + 400 qp
+    Type         : armour
+    Wear         : feet, arms, hold
+    Keywords     : robes mage
+    Long desc    : A small pile of cloth lies here.
+    Values       : 30 0 0 54
+    Applies      : spells -100, ac -50, mana +1000
+
+  VNUM 29612  Ring of Meditation
+    Command      : magearmor ring — 100 primal + 400 qp
+    Type         : armour
+    Wear         : feet, hold
+    Keywords     : ring mage
+    Long desc    : A small ring lies here.
+    Values       : 30 0 0 57
+    Applies      : spells -100, ac -50, mana +1000
+
+  VNUM 29613  an engraved talisman
+    Command      : magearmor talisman — 100 primal + 400 qp
+    Type         : armour
+    Wear         : feet, hold
+    Keywords     : talisman mage
+    Long desc    : A silver talisman lies here.
+    Values       : 30 0 0 16
+    Applies      : spells -100, moves +50, hitpoints +50, mana +1000
+
+  VNUM 29614  breastplate of inner fortitude
+    Command      : magearmor breastplate — 100 primal + 400 qp
+    Type         : armour
+    Wear         : feet, hold
+    Keywords     : breastplate mage
+    Long desc    : A gold breastplate lies here.
+    Values       : 30 0 0 16
+    Applies      : spells -100, ac -50, mana +1000
+
+  VNUM 29615  the legendary staff of Raistlin
+    Command      : magearmor staff — 100 primal + 400 qp
+    Type         : armour
+    Wear         : feet, hold
+    Keywords     : staff mage
+    Long desc    : A long wooden staff stands here of its own power.
+    Values       : 50 0 0 8
+    Applies      : spells -100, ac -50, mana +1000
+
+  VNUM 29616  the Tome of Wisdom
+    Command      : staff-granted (level ≥ 6)
+    Type         : spellbook
+    Wear         : feet, hold
+    Keywords     : tome wisdom archmage
+    Long desc    : A large dusty book lies on the floor here.
+    Applies      : spells -500, ac -100, mana +2000
+
+──────────────────────────────────────────────────────────────────────────────
+  CLASS: Ninja
+──────────────────────────────────────────────────────────────────────────────
+
+  VNUM 29617  a Kabuto
+    Command      : ninjaarmor kabuto — 100 primal + 400 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : ninja kabuto helmet
+    Long desc    : A Kabuto lies here on the ground.
+    Values       : 30 1 6 5
+    Applies      : moves +35, hitpoints +35, ac -50
+
+  VNUM 29618  a Muneate
+    Command      : ninjaarmor muneate — 100 primal + 400 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : ninja muneate plate
+    Long desc    : A Muneate
+    Values       : 30 1 6 17
+    Applies      : damroll +500, moves +35, hitpoints +35, ac -100
+
+  VNUM 29619  eri
+    Command      : ninjaarmor eri — 100 primal + 400 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : ninja eri collar
+    Long desc    : A Eri lies here.
+    Values       : 25 0 0 57
+    Applies      : ac -50, damroll +500, moves +35, hitpoints +35
+
+  VNUM 29620  Tanto
+    Command      : ninjaarmor tanto — 100 primal + 400 qp
+    Type         : weapon
+    Wear         : hold
+    Keywords     : ninja tanto dagger
+    Long desc    : Tanto
+    Values       : 53 20 30 11
+    Applies      : ac -50, damroll +500, moves +30, hitpoints +30
+
+  VNUM 29621  Kyoujin
+    Command      : staff-granted (gen ≤ 2)
+    Type         : weapon
+    Wear         : hold
+    Keywords     : ninja kyoujin dagger
+    Long desc    : Kyoujin
+    Values       : 8004 50 50 11
+    Applies      : ac -50, damroll +500, moves +45, hitpoints +45
+
+──────────────────────────────────────────────────────────────────────────────
+  CLASS: Werewolf
+──────────────────────────────────────────────────────────────────────────────
+
+  VNUM 29622  Moon Ring
+    Command      : wolfarmor ring — 100 primal + 400 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : wolf moon ring
+    Long desc    : A small, blue ring
+    Values       : 25 0 0 57
+    Applies      : ac -50, moves +25, hitpoints +25, hitroll +500
+
+  VNUM 29623  Paws of Gaia
+    Command      : wolfarmor paws — 100 primal + 400 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : wolf paws gaia
+    Long desc    : An odd pair of boots
+    Values       : 25 0 0 46
+    Applies      : ac -50, moves +30, hitpoints +30, hitroll +500
+
+  VNUM 29624  Fur of the Wolf
+    Command      : wolfarmor fur — 100 primal + 400 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : wolf fur plate
+    Long desc    : An odd bodypiece
+    Values       : 25 0 0 16
+    Applies      : hitroll +1000, ac -50, moves +25, hitpoints +25
+
+  VNUM 29625  Belt of the Fallen Wyrm
+    Command      : wolfarmor belt — 100 primal + 400 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : wolf belt fallen wyrm
+    Long desc    : A red belt
+    Values       : 25 0 0 2
+    Applies      : ac -50, moves +25, hitpoints +25, str +5
+
+  VNUM 29626  Lesser Klaive
+    Command      : wolfarmor klaive — 100 primal + 400 qp
+    Type         : weapon
+    Wear         : hold
+    Keywords     : wolf lesser klaive
+    Long desc    : A silvery weapon
+    Values       : 4 20 30 1
+    Applies      : hitroll +500, moves +30, hitpoints +30, str +5
+
+  VNUM 29627  Greater Klaive
+    Command      : staff-granted (gen ≤ 2)
+    Type         : weapon
+    Wear         : hold
+    Keywords     : wolf greater klaive
+    Long desc    : A large silvery weapon
+    Values       : 18000 35 45 1
+    Applies      : hitroll +200, ac -50, moves +40, hitpoints +40
+
+──────────────────────────────────────────────────────────────────────────────
+  CLASS: Demon
+──────────────────────────────────────────────────────────────────────────────
+
+  VNUM 29650  a %s %sic ring
+    Command      : demonarmour <colour> ring — 5000 power + 100-1500 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : %s %sic ring
+    Long desc    : A ring crafted from %s %ssteel lies here.
+    Values       : 25 0 0 0
+    Notes        : template: %s=colour
+
+  VNUM 29651  a %s %sic collar
+    Command      : demonarmour <colour> collar — 5000 power + 100-1500 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : %s %sic collar
+    Long desc    : A collar crafted from %s %ssteel lies here.
+    Values       : 25 0 0 0
+    Notes        : template
+
+  VNUM 29652  a %s %sic breastplate
+    Command      : demonarmour <colour> plate — 5000 power + 100-1500 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : %s %sic armor armour breastplate plate
+    Long desc    : A collar crafted from %s %ssteel lies here.
+    Values       : 25 0 0 0
+    Notes        : template
+
+  VNUM 29653  a %s %sic helmet
+    Command      : demonarmour <colour> helmet — 5000 power + 100-1500 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : %s %sic helmet
+    Long desc    : A helmet crafted from %s %ssteel lies here.
+    Values       : 25 0 0 0
+    Notes        : template
+
+  VNUM 29654  a pair of %s %sic leggings
+    Command      : demonarmour <colour> leggings — 5000 power + 100-1500 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : %s %sic leggings
+    Long desc    : A pair of leggings crafted from %s %ssteel lies here.
+    Values       : 25 0 0 0
+    Notes        : template
+
+  VNUM 29655  a pair of %s %sic boots
+    Command      : demonarmour <colour> boots — 5000 power + 100-1500 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : %s %sic boots
+    Long desc    : A pair of boots crafted from %s %ssteel lies here.
+    Values       : 25 0 0 0
+    Notes        : template
+
+  VNUM 29656  a pair of %s %sic gauntlets
+    Command      : demonarmour <colour> gauntlets — 5000 power + 100-1500 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : %s %sic gauntlets gloves
+    Long desc    : A pair of gauntlets crafted from %s %ssteel lies here.
+    Values       : 25 0 0 0
+    Notes        : template
+
+  VNUM 29657  a pair of %s %sic sleeves
+    Command      : demonarmour <colour> sleeves — 5000 power + 100-1500 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : %s %sic sleeves
+    Long desc    : A pair of sleeves crafted from %s %ssteel lies here.
+    Values       : 25 0 0 0
+    Notes        : template
+
+  VNUM 29658  a %s %sic cape
+    Command      : demonarmour <colour> cape — 5000 power + 100-1500 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : %s %sic cape
+    Long desc    : A cape crafted from %s %ssilk lies here.
+    Values       : 25 0 0 0
+    Notes        : template
+
+  VNUM 29659  a %s %sic belt
+    Command      : demonarmour <colour> belt — 5000 power + 100-1500 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : %s %sic belt
+    Long desc    : A belt crafted from %s %ssteel lies here.
+    Values       : 25 0 0 0
+    Notes        : template
+
+  VNUM 29660  a %s %sic bracer
+    Command      : demonarmour <colour> bracer — 5000 power + 100-1500 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : %s %sic bracer
+    Long desc    : A bracer crafted from %s %ssteel lies here.
+    Values       : 25 0 0 0
+    Notes        : template
+
+  VNUM 29661  a %s %sic visor
+    Command      : demonarmour <colour> visor — 5000 power + 100-1500 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : %s %sic visor
+    Long desc    : A visor crafted from %s %ssteel lies here.
+    Values       : 25 0 0 0
+    Notes        : template
+
+  VNUM 29662  a black demonic longsword
+    Command      : soulblade longsword — granted by elder demon (disc[10])
+    Type         : weapon
+    Wear         : shield, hold
+    Keywords     : black demonic longsword sword
+    Long desc    : A longsword crafted from black demonsteel lies here.
+    Values       : 18000 25 50 3
+    Applies      : moves +50, hitpoints +50
+
+  VNUM 29663  a black demonic shortsword
+    Command      : soulblade shortsword — granted by elder demon (disc[10])
+    Type         : weapon
+    Wear         : shield, hold
+    Keywords     : black demonic shortsword sword
+    Long desc    : A shortsword crafted from black demonsteel lies here.
+    Values       : 17000 25 50 11
+    Applies      : moves +50, hitpoints +50
+
+──────────────────────────────────────────────────────────────────────────────
+  CLASS: Angel
+──────────────────────────────────────────────────────────────────────────────
+
+  VNUM 29650  a %s %sic ring
+    Command      : angelarmour <colour> ring — 5000 power + 100-1500 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : %s %sic ring
+    Long desc    : A ring crafted from %s %ssteel lies here.
+    Values       : 25 0 0 0
+    Notes        : shared template with Demon
+
+  VNUM 29651  a %s %sic collar
+    Command      : angelarmour <colour> collar — 5000 power + 100-1500 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : %s %sic collar
+    Long desc    : A collar crafted from %s %ssteel lies here.
+    Values       : 25 0 0 0
+    Notes        : shared template
+
+  VNUM 29652  a %s %sic breastplate
+    Command      : angelarmour <colour> plate — 5000 power + 100-1500 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : %s %sic armor armour breastplate plate
+    Long desc    : A collar crafted from %s %ssteel lies here.
+    Values       : 25 0 0 0
+    Notes        : shared template
+
+  VNUM 29653  a %s %sic helmet
+    Command      : angelarmour <colour> helmet — 5000 power + 100-1500 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : %s %sic helmet
+    Long desc    : A helmet crafted from %s %ssteel lies here.
+    Values       : 25 0 0 0
+    Notes        : shared template
+
+  VNUM 29654  a pair of %s %sic leggings
+    Command      : angelarmour <colour> leggings — 5000 power + 100-1500 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : %s %sic leggings
+    Long desc    : A pair of leggings crafted from %s %ssteel lies here.
+    Values       : 25 0 0 0
+    Notes        : shared template
+
+  VNUM 29655  a pair of %s %sic boots
+    Command      : angelarmour <colour> boots — 5000 power + 100-1500 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : %s %sic boots
+    Long desc    : A pair of boots crafted from %s %ssteel lies here.
+    Values       : 25 0 0 0
+    Notes        : shared template
+
+  VNUM 29656  a pair of %s %sic gauntlets
+    Command      : angelarmour <colour> gauntlets — 5000 power + 100-1500 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : %s %sic gauntlets gloves
+    Long desc    : A pair of gauntlets crafted from %s %ssteel lies here.
+    Values       : 25 0 0 0
+    Notes        : shared template
+
+  VNUM 29657  a pair of %s %sic sleeves
+    Command      : angelarmour <colour> sleeves — 5000 power + 100-1500 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : %s %sic sleeves
+    Long desc    : A pair of sleeves crafted from %s %ssteel lies here.
+    Values       : 25 0 0 0
+    Notes        : shared template
+
+  VNUM 29658  a %s %sic cape
+    Command      : angelarmour <colour> cape — 5000 power + 100-1500 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : %s %sic cape
+    Long desc    : A cape crafted from %s %ssilk lies here.
+    Values       : 25 0 0 0
+    Notes        : shared template
+
+  VNUM 29659  a %s %sic belt
+    Command      : angelarmour <colour> belt — 5000 power + 100-1500 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : %s %sic belt
+    Long desc    : A belt crafted from %s %ssteel lies here.
+    Values       : 25 0 0 0
+    Notes        : shared template
+
+  VNUM 29660  a %s %sic bracer
+    Command      : angelarmour <colour> bracer — 5000 power + 100-1500 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : %s %sic bracer
+    Long desc    : A bracer crafted from %s %ssteel lies here.
+    Values       : 25 0 0 0
+    Notes        : shared template
+
+  VNUM 29661  a %s %sic visor
+    Command      : angelarmour <colour> visor — 5000 power + 100-1500 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : %s %sic visor
+    Long desc    : A visor crafted from %s %ssteel lies here.
+    Values       : 25 0 0 0
+    Notes        : shared template
+
+  VNUM 29664  a white angelic longsword
+    Command      : soulblade longsword — granted by elder angel (disc[10])
+    Type         : weapon
+    Wear         : about, hold
+    Keywords     : white angelic longsword sword
+    Long desc    : A longsword crafted from white angelsteel lies here.
+    Values       : 18000 25 50 3
+    Applies      : moves +50, hitpoints +50
+
+  VNUM 29665  a white angelic shortsword
+    Command      : soulblade shortsword — granted by elder angel (disc[10])
+    Type         : weapon
+    Wear         : about, hold
+    Keywords     : white angelic shortsword sword
+    Long desc    : A shortsword crafted from white angelsteel lies here.
+    Values       : 17000 25 50 11
+    Applies      : moves +50, hitpoints +50
+
+──────────────────────────────────────────────────────────────────────────────
+  CLASS: Kindred of East
+──────────────────────────────────────────────────────────────────────────────
+
+  VNUM 29687    [MISSING AREA DEF]
+    Command      : chiweapon ChiDagger — 25 chi, Tapestry discipline >2
+    Notes        : MISSING: no area definition
+
+  VNUM 29688    [MISSING AREA DEF]
+    Command      : chiweapon YangStaff — 25 chi, Yang discipline >1
+    Notes        : MISSING: no area definition
+
+  VNUM 29689    [MISSING AREA DEF]
+    Command      : chiweapon YinFang — 25 chi, Yin discipline >1
+    Notes        : MISSING: no area definition
+
+  VNUM 29714  A long robe
+    Command      : koequip robe — 70 primal
+    Type         : armour
+    Wear         : hold
+    Keywords     : robe koe
+    Long desc    : A long black robe lies here.
+    Values       : 30 1 6 57
+    Applies      : ac -100, hitpoints +35, moves +35, damroll +1000
+
+  VNUM 29715  A pair of sandles
+    Command      : koequip sandles — 70 primal
+    Type         : armour
+    Wear         : hold
+    Keywords     : sandles koe
+    Long desc    : A set of sandles sit on the floor.
+    Values       : 25 0 0 46
+    Applies      : hitroll +500, hitpoints +30, moves +30, ac -50
+
+  VNUM 29716  A pendant
+    Command      : koequip pendent — 70 primal
+    Type         : armour
+    Wear         : hold
+    Keywords     : Pendant koe
+    Long desc    : A pendant lies curled up on the floor
+    Values       : 25 0 0 57
+    Applies      : hitpoints +35, moves +35, hitroll +500, ac -50
+
+  VNUM 29717  A bracelet
+    Command      : koequip bracelet — 70 primal
+    Type         : armour
+    Wear         : hold
+    Keywords     : bracelet koe
+    Long desc    : A shiny bracelet glimmers on the ground
+    Values       : 25 0 0 17
+    Applies      : hitpoints +35, moves +35, hitroll +500, ac -100
+
+──────────────────────────────────────────────────────────────────────────────
+  CLASS: Fae
+──────────────────────────────────────────────────────────────────────────────
+
+  VNUM 29718  A red crown
+    Command      : faeequipment crown — 100 primal + 400 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : crown fae
+    Long desc    : We'll set descs later
+    Values       : 25 0 0 11
+    Applies      : ac -100, hitpoints +50, moves +50
+
+  VNUM 29719  A forest green cloak
+    Command      : faeequipment cloak — 100 primal + 400 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : cloak fae
+    Long desc    : We'll set descs later
+    Values       : 25 0 0 17
+    Applies      : hitpoints +50, moves +50, ac -100
+
+  VNUM 29720  A talisman of the Woods
+    Command      : faeequipment talisman — 100 primal + 400 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : talisman fae
+    Long desc    : We'll set these later
+    Values       : 25 0 0 10
+    Applies      : ac -100, hitpoints +50, moves +50
+
+  VNUM 29721  A pendant of the Mother
+    Command      : faeequipment pendant — 100 primal + 400 qp
+    Type         : armour
+    Wear         : hold
+    Keywords     : pendant fae
+    Long desc    : We'll set these later
+    Values       : 25 0 0 12
+    Applies      : ac -100, moves +50, hitpoints +50
+
+  VNUM 29722  A long woodland rapier
+    Command      : faeequipment rapier — 100 primal + 400 qp
+    Type         : weapon
+    Wear         : hold
+    Keywords     : rapier fae
+    Long desc    : We'll set these later
+    Values       : 68 20 30 11
+    Applies      : hitpoints +50, moves +50
+
+
+==============================================================================
+  SUMMARY: 73 class equipment entries across 9 classes
+  Missing area definitions: 3 vnums
+==============================================================================
